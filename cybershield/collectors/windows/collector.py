@@ -168,6 +168,37 @@ def _collect_fast_arp() -> list[NetworkAssetRecord]:
     return records
 
 
+def _normalize_neighbor_payload(payload: Any) -> list[NetworkAssetRecord]:
+    """Normalize neighbors supplied by COM or CIM WMI payloads."""
+    if not isinstance(payload, list):
+        return []
+    now = utc_now_iso()
+    records: list[NetworkAssetRecord] = []
+    for item in payload:
+        if not isinstance(item, dict):
+            continue
+        ip = str(item.get("IPAddress") or "").strip()
+        mac = str(item.get("LinkLayerAddress") or "").strip().replace("-", ":").upper()
+        if not ip or not mac:
+            continue
+        if mac in ("FF:FF:FF:FF:FF:FF", "00:00:00:00:00:00") or mac.startswith("01:00:5E"):
+            continue
+        is_rand = bool(int(mac.split(":")[0], 16) & 0x02)
+        records.append(NetworkAssetRecord(
+            ip_address=ip,
+            mac_address=mac,
+            observation_source="windows_arp_table",
+            first_observed=now,
+            last_observed=now,
+            is_randomized_mac=is_rand,
+            metadata={
+                "entry_type": str(item.get("State") or ""),
+                "interface_alias": str(item.get("InterfaceAlias") or ""),
+            },
+        ))
+    return records
+
+
 def _query_wmi_in_process(include_static: bool = True, skip_tpm: bool = False) -> Optional[dict[str, Any]]:
     """Fast in-process COM WMI collector (~1.5s full / ~1.0s dynamic) with clean COM teardown."""
     try:
@@ -306,6 +337,8 @@ class WindowsHardwareCollector(BaseHardwareCollector):
 
         # Fast arp -a neighbor lookup (~40ms)
         neighbors = _collect_fast_arp()
+        if not neighbors:
+            neighbors = _normalize_neighbor_payload(payload.get("neighbors"))
         if neighbors:
             result.active_sources.append("windows_arp_table")
         result.network_neighbors = neighbors

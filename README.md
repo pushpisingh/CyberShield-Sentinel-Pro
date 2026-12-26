@@ -187,6 +187,22 @@ CyberShield Sentinel Pro intentionally documents what it *cannot* guarantee:
 
 ---
 
+## Commercial Licensing
+
+CyberShield Sentinel Pro is available under a proprietary commercial license:
+
+| Package | Price | Scope |
+|---|---:|---|
+| Individual endpoint | ₹999 | 1 endpoint, 1 year |
+| Small organization | ₹4,999 | Up to 25 endpoints, 1 year |
+| Enterprise | ₹9,999 | Up to 100 endpoints, 1 year |
+
+For a license, pay the selected package using UPI ID `pushpender295@ptaxis`, then send the Payment Transaction ID and intended organization/endpoints through a [GitHub issue](https://github.com/pushpisingh/CyberShield-Sentinel-Pro/issues/new). Access and license terms are confirmed after payment verification.
+
+This listing is for the Windows portable release. The public bundle remains unsigned and requires checksum verification. Product limitations are disclosed in [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md).
+
+---
+
 ## License & Notice
 
 **Proprietary — Centorion Consultancies.** All rights reserved unless a separate open-source license file is explicitly added by the organization.  
