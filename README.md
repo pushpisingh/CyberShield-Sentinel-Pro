@@ -7,6 +7,21 @@
 
 ---
 
+## Screenshots
+
+*Sanitized screenshots from CyberShield Sentinel Pro `v1.4.0-SECURITY-RC18` (`DEMO-PC`, LAN hosts/MACs redacted).*
+
+### Security Operations Dashboard
+![Security Operations Dashboard](docs/screenshots/dashboard.jpg)
+
+### Network Inventory & Interactive 3D Device Relationship Map
+![Network Inventory and 3D Device Relationship Map](docs/screenshots/network-3d-map.jpg)
+
+### Security Alerts (Bulk Triage Checkboxes & Open-Alerts-Only Filter)
+![Security Alerts](docs/screenshots/security-alerts.jpg)
+
+---
+
 ## Why CyberShield Sentinel Pro?
 
 Most endpoint security tools need the cloud, heavy RAM, subscriptions, and send telemetry off your machine. **CyberShield Sentinel Pro** takes the opposite approach:
