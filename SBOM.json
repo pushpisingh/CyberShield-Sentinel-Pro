@@ -1,0 +1,316 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-24T10:27:09Z",
+    "component": {
+      "type": "application",
+      "name": "CyberShield Sentinel Pro",
+      "version": "1.4.0-SECURITY-RC18",
+      "supplier": {
+        "name": "Centorion Consultancies"
+      }
+    },
+    "runtime": "Python 3.14.11 (Windows-10-10.0.19044-SP0)"
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "license": "MIT",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/annotated-types@0.8.0"
+    },
+    {
+      "type": "library",
+      "name": "anyio",
+      "version": "4.16.0",
+      "license": "MIT",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/anyio@4.16.0"
+    },
+    {
+      "type": "library",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "license": "MPL-2.0",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/certifi@2026.11.20"
+    },
+    {
+      "type": "library",
+      "name": "cffi",
+      "version": "2.1.1",
+      "license": "MIT-0",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/cffi@2.1.1"
+    },
+    {
+      "type": "library",
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "license": "MIT",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/charset-normalizer@3.5.3"
+    },
+    {
+      "type": "library",
+      "name": "colorama",
+      "version": "0.4.6",
+      "license": "BSD License",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/colorama@0.4.6"
+    },
+    {
+      "type": "library",
+      "name": "coverage",
+      "version": "7.18.0",
+      "license": "Apache-2.0",
+      "scope": "development",
+      "dependency_type": "dev",
+      "purl": "pkg:pypi/coverage@7.18.0"
+    },
+    {
+      "type": "library",
+      "name": "cryptography",
+      "version": "51.0.1",
+      "license": "Apache-2.0 OR BSD-3-Clause",
+      "scope": "runtime",
+      "dependency_type": "direct",
+      "purl": "pkg:pypi/cryptography@51.0.1"
+    },
+    {
+      "type": "library",
+      "name": "greenlet",
+      "version": "3.5.6",
+      "license": "MIT AND PSF-2.0",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/greenlet@3.5.6"
+    },
+    {
+      "type": "library",
+      "name": "h11",
+      "version": "0.16.0",
+      "license": "MIT",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/h11@0.16.0"
+    },
+    {
+      "type": "library",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "license": "BSD-3-Clause",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/httpcore@1.0.9"
+    },
+    {
+      "type": "library",
+      "name": "httpx",
+      "version": "0.29.0",
+      "license": "BSD-3-Clause",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/httpx@0.29.0"
+    },
+    {
+      "type": "library",
+      "name": "idna",
+      "version": "3.22",
+      "license": "BSD-3-Clause",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/idna@3.22"
+    },
+    {
+      "type": "library",
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "license": "MIT",
+      "scope": "development",
+      "dependency_type": "dev",
+      "purl": "pkg:pypi/iniconfig@2.3.1"
+    },
+    {
+      "type": "library",
+      "name": "packaging",
+      "version": "26.4",
+      "license": "Apache-2.0 OR BSD-2-Clause",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/packaging@26.4"
+    },
+    {
+      "type": "library",
+      "name": "pillow",
+      "version": "13.0.0",
+      "license": "MIT-CMU",
+      "scope": "runtime",
+      "dependency_type": "direct",
+      "purl": "pkg:pypi/pillow@13.0.0"
+    },
+    {
+      "type": "library",
+      "name": "pip",
+      "version": "26.3.1",
+      "license": "MIT",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/pip@26.3.1"
+    },
+    {
+      "type": "library",
+      "name": "playwright",
+      "version": "1.66.1",
+      "license": "Apache-2.0",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/playwright@1.66.1"
+    },
+    {
+      "type": "library",
+      "name": "pluggy",
+      "version": "1.7.0",
+      "license": "MIT",
+      "scope": "development",
+      "dependency_type": "dev",
+      "purl": "pkg:pypi/pluggy@1.7.0"
+    },
+    {
+      "type": "library",
+      "name": "psutil",
+      "version": "7.2.2",
+      "license": "BSD-3-Clause",
+      "scope": "runtime",
+      "dependency_type": "direct",
+      "purl": "pkg:pypi/psutil@7.2.2"
+    },
+    {
+      "type": "library",
+      "name": "pycparser",
+      "version": "3.12",
+      "license": "BSD-3-Clause",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/pycparser@3.12"
+    },
+    {
+      "type": "library",
+      "name": "pydantic",
+      "version": "2.14.4",
+      "license": "MIT",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/pydantic@2.14.4"
+    },
+    {
+      "type": "library",
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "license": "MIT",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/pydantic_core@2.50.5"
+    },
+    {
+      "type": "library",
+      "name": "Pygments",
+      "version": "2.21.1",
+      "license": "BSD-2-Clause",
+      "scope": "development",
+      "dependency_type": "dev",
+      "purl": "pkg:pypi/pygments@2.21.1"
+    },
+    {
+      "type": "library",
+      "name": "PySide6_Essentials",
+      "version": "6.12.1",
+      "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/pyside6_essentials@6.12.1"
+    },
+    {
+      "type": "library",
+      "name": "pytest",
+      "version": "9.2.0",
+      "license": "MIT",
+      "scope": "development",
+      "dependency_type": "dev",
+      "purl": "pkg:pypi/pytest@9.2.0"
+    },
+    {
+      "type": "library",
+      "name": "pytest-cov",
+      "version": "7.1.0",
+      "license": "MIT",
+      "scope": "development",
+      "dependency_type": "dev",
+      "purl": "pkg:pypi/pytest-cov@7.1.0"
+    },
+    {
+      "type": "library",
+      "name": "pytest-qt",
+      "version": "4.5.0",
+      "license": "MIT",
+      "scope": "development",
+      "dependency_type": "dev",
+      "purl": "pkg:pypi/pytest-qt@4.5.0"
+    },
+    {
+      "type": "library",
+      "name": "pywin32",
+      "version": "312",
+      "license": "PSF",
+      "scope": "runtime",
+      "dependency_type": "direct",
+      "purl": "pkg:pypi/pywin32@312"
+    },
+    {
+      "type": "library",
+      "name": "reportlab",
+      "version": "5.2.0",
+      "license": "BSD License",
+      "scope": "runtime",
+      "dependency_type": "direct",
+      "purl": "pkg:pypi/reportlab@5.2.0"
+    },
+    {
+      "type": "library",
+      "name": "shiboken6",
+      "version": "6.12.1",
+      "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "scope": "runtime",
+      "dependency_type": "direct",
+      "purl": "pkg:pypi/shiboken6@6.12.1"
+    },
+    {
+      "type": "library",
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "license": "MIT",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/typing-inspection@0.4.5"
+    },
+    {
+      "type": "library",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "license": "PSF-2.0",
+      "scope": "runtime",
+      "dependency_type": "transitive",
+      "purl": "pkg:pypi/typing_extensions@4.16.0"
+    }
+  ]
+}

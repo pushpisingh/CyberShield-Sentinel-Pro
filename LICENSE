@@ -1,0 +1,34 @@
+PROPRIETARY SOFTWARE LICENSE
+Copyright (c) 2026 Centorion Consultancies. All rights reserved.
+
+CyberShield Sentinel Pro — source code, documentation, build scripts, and
+associated release artifacts — is proprietary software owned by Centorion
+Consultancies.
+
+1. Permitted Viewing & Evaluation
+   You may view this repository on GitHub for evaluation, learning, security
+   review, and internal proof-of-concept testing on systems you own or are
+   explicitly authorized to administer.
+
+2. Restrictions
+   Without prior written permission from Centorion Consultancies, you may not:
+   - Redistribute, sublicense, sell, rent, or publish derivative works or
+     rebranded copies of this software (in source or binary form).
+   - Remove or alter copyright, attribution, or license notices.
+   - Use this software on unauthorized systems or for malicious purposes.
+
+3. Third-Party Components
+   Third-party libraries referenced or bundled in compiled releases (such as
+   PySide6, cryptography, psutil, pyudev, and reportlab) remain governed by
+   their respective open-source licenses. See THIRD_PARTY_LICENSES.md and
+   SBOM.json for details.
+
+4. No Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   CENTORION CONSULTANCIES BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY ARISING FROM USE OF THE SOFTWARE.
+
+For commercial licensing or authorization inquiries, contact Centorion
+Consultancies via this repository.

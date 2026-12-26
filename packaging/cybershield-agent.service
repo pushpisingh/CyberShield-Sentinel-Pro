@@ -1,0 +1,21 @@
+[Unit]
+Description=CyberShield Sentinel Pro Monitoring Agent (Centorion Consultancies)
+After=network.target local-fs.target
+
+[Service]
+Type=simple
+User=cybershield
+Group=cybershield
+WorkingDirectory=/opt/cybershield-sentinel-pro
+ExecStart=/usr/bin/python3 /opt/cybershield-sentinel-pro/agent_main.py
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/cybershield-sentinel-pro
+PrivateTmp=true
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

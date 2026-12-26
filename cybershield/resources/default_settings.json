@@ -1,0 +1,20 @@
+{
+  "organization": "Centorion Consultancies",
+  "deployment_mode": "standalone",
+  "theme": "dark",
+  "timezone": "local",
+  "low_resource_mode": true,
+  "inventory_poll_interval_sec": 30,
+  "network_poll_interval_sec": 60,
+  "event_queue_maxsize": 4096,
+  "retention_days": 365,
+  "ipc_host": "127.0.0.1",
+  "ipc_port": 49173,
+  "console_host": "127.0.0.1",
+  "console_port": 8443,
+  "notifications_enabled": true,
+  "notification_cooldown_sec": 60,
+  "log_level": "INFO",
+  "firmware_stale_days": 90,
+  "anomaly_window_days": 30
+}

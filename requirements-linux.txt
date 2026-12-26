@@ -1,0 +1,3 @@
+-r requirements.txt
+pyudev>=0.24; sys_platform == 'linux'
+pyroute2>=0.7; sys_platform == 'linux'

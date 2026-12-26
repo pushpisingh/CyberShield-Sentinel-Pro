@@ -1,0 +1,60 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+.build_venv/
+venv/
+env/
+*.egg-info/
+
+# Build, packaging & release artifacts
+build/
+dist/
+release/
+*.exe
+*.dll
+*.pyd
+*.zip
+
+# Local checkpoints & test caches
+.checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+regression.xml
+coverage.json
+
+# External immutable review fixtures (never bundled in repo/releases)
+independent_checks/
+independent_rc6/
+independent_rc7/
+independent_rc8/
+independent_rc9/
+
+# Runtime data, logs, backups & local secrets (NEVER commit!)
+data/
+logs/
+keys/
+certs/
+backups/
+acceptance_progress.json
+settings.json
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.key
+*.pem
+*.pfx
+*.p12
+*.log
+
+# OS & editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
